@@ -15,7 +15,7 @@ It is like a tree, not a flat list. To visit all elements, you will need to do a
 
 
 
-SVGDocument has a list of definitions. All elements with id goes to definitions, so, your filters will be there, inside filter collections.
+SVGDocument has a list of definitions. **All elements with id goes to definitions**, so, your filters will be there, inside filter collections.
 You can use the following functions to retrieve them
 
 ```
@@ -30,10 +30,13 @@ getDefinition(id:String):Object
 ```
 
 Styles are also on the SVGDocument. Take a look on those functions:
+```
+//Returns a list of selectors of all style declarations
+listStyleDeclarations():Vector.<String> 
 
-listStyleDeclarations():Vector.<String> //Returns a list of selectors of all style declarations
-getStyleDeclaration(selector:String):StyleDeclaration  //Get the style declaration
-
+//Get the style declaration
+getStyleDeclaration(selector:String):StyleDeclaration  
+```
 Each style declaration is composed by the selector and the properties.
 ```
 rect {
