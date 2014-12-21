@@ -41,3 +41,14 @@ rect {
 }
 ```
 Take a look on: [StyleDeclaration](https://github.com/LucasLorentz/AS3SVGRenderer/blob/master/SVGRenderer/src/com/lorentz/SVG/data/style/StyleDeclaration.as)
+
+***
+**Changing Properties**
+
+Example:
+```
+var rect: SVGRect = svgDocument.getDefinition("myRectId");
+rect.svgWidth = "20%";
+rect.style.setProperty("fill", "#000");
+```
+The library will detect the changes and render again only the affected parts.
