@@ -55,3 +55,18 @@ rect.svgWidth = "20%";
 rect.style.setProperty("fill", "#000");
 ```
 The library will detect the changes and render again only the affected parts.
+
+***
+
+**Editing SVG Test**
+
+Not currently supported. The library has TextField and TLF text renderers. Both would support text editing with some minor changes.
+
+If you have a very simple text element. You could create a custom text renderer, based on the file: [TLFSVGTextDrawer](https://github.com/LucasLorentz/AS3SVGRenderer/blob/master/SVGRendererTLF/src/com/lorentz/SVG/text/TLFSVGTextDrawer.as)
+
+Changing the SelectionManager to EditManager, on line:
+```
+textFlow.interactionManager = new SelectionManager();
+```
+
+But to make it work with tspan, line breaks, formatting and so on. You would need to edit text on a rich text editor, maybe made with TLF too, and then generate tspans, texts, with pre-calculated positions.
