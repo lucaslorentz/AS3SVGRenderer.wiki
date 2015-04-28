@@ -1,3 +1,11 @@
+**Interacting with SVG content**
+
+The library is asynchronous, and you must wait the parse completes before interacting with SVG content. It would be:
+```
+svgDocument.addEventListener(SVGEvent.PARSE_COMPLETE, function(e:SVGEvent):void {
+//Now you can interact with the content
+});
+```
 
 **Accessing Elements**<br>
 Every svg container has the methods: getElementAt, and numElements. Using that you can iterate through the children of an element.
